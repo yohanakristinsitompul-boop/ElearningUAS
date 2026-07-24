@@ -10,11 +10,17 @@
 
 ## 📸 Screenshots
 
-| Login Screen | Home Screen | Feature Screen |
-|:---:|:---:|:---:|
-| ![Login]<img width="750" height="1600" alt="WhatsApp Image 2026-07-25 at 01 40 16 (1)" src="https://github.com/user-attachments/assets/f96615fb-aad0-4574-b16b-3e15cc647b49" /> |
-| ![Home]<img width="746" height="1600" alt="WhatsApp Image 2026-07-25 at 01 40 32" src="https://github.com/user-attachments/assets/e8579419-4d06-446e-9e47-c9aaa70f86e7" /> |
-| ![Feature]<img width="745" height="1600" alt="WhatsApp Image 2026-07-25 at 01 42 22" src="https://github.com/user-attachments/assets/2072ebad-48c2-4392-8e2a-4f1fcadbb7d8" /> <img width="745" height="1600" alt="WhatsApp Image 2026-07-25 at 01 42 30" src="https://github.com/user-attachments/assets/0263b446-22f2-485c-9a96-4b39388cf5e9" />
+| Login Screen | 
+|:---:|
+| [Login]<img width="750" height="1600" alt="WhatsApp Image 2026-07-25 at 01 40 16 (1)" src="https://github.com/user-attachments/assets/f96615fb-aad0-4574-b16b-3e15cc647b49" /> |
+
+| Home Screen |
+|:---:|
+| [Home]<img width="746" height="1600" alt="WhatsApp Image 2026-07-25 at 01 40 32" src="https://github.com/user-attachments/assets/e8579419-4d06-446e-9e47-c9aaa70f86e7" /> |
+
+| Feature Screen |
+|:---:|
+| [Feature]<img width="745" height="1600" alt="WhatsApp Image 2026-07-25 at 01 42 22" src="https://github.com/user-attachments/assets/2072ebad-48c2-4392-8e2a-4f1fcadbb7d8" /> <img width="745" height="1600" alt="WhatsApp Image 2026-07-25 at 01 42 30" src="https://github.com/user-attachments/assets/0263b446-22f2-485c-9a96-4b39388cf5e9" />
 <img width="745" height="1600" alt="WhatsApp Image 2026-07-25 at 01 43 11" src="https://github.com/user-attachments/assets/cb126610-e43d-49a7-9bd4-08284f9fb7a6" /> <img width="746" height="1600" alt="WhatsApp Image 2026-07-25 at 01 44 07" src="https://github.com/user-attachments/assets/cb627c92-e764-46c4-a11f-8cb6a4157a37" /> |
 
 ---
